@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0d1117;
+  --surface: #161b22;
+  --surface-alt: #1f2937;
+  --muted: #8b949e;
+  --border: #30363d;
+  --text: #f0f6fc;
+  --accent: #2f81f7;
+  --accent-soft: #1f6feb;
+  --success: #3fb950;
+  --danger: #f85149;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at 20% 10%, #111d2f 0%, #0d1117 45%), var(--background);
+  color: var(--text);
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-space), ui-sans-serif, system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+.prose {
+  color: var(--text);
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(22, 27, 34, 0.94) 0%, rgba(13, 17, 23, 0.94) 100%);
+  border-radius: 14px;
+}
+
+.glow {
+  box-shadow: 0 0 0 1px rgba(47, 129, 247, 0.2), 0 18px 36px rgba(31, 111, 235, 0.2);
+}
+
+.metric {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.8rem;
+  background: rgba(31, 41, 55, 0.45);
+}

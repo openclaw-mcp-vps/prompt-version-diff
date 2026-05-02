@@ -1,0 +1,3 @@
+// Intentionally unused.
+// This project avoids Prisma/ORM runtime usage per deployment constraints.
+// Persistence is implemented with filesystem JSON storage in `data/store.json`.
